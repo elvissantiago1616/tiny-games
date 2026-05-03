@@ -1,1 +1,4 @@
-print("Hello World!)
+//This is not completed
+
+print("Welcome to the Lucky 7 tiny game!)
+print("The goal of this game is to roll two dice and get a sum of 7.")
